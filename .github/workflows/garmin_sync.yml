@@ -1,7 +1,7 @@
 name: Garmin Connect to IronPulse Sync
 
 on:
-    workflow_dispatch:
+  workflow_dispatch:
     inputs:
       days_back:
         description: 'Number of past days to fetch from Garmin Connect'
